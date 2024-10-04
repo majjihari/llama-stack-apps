@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -166,3 +165,5 @@ app/uploads/
 xcuserdata/
 *.pte
 *.model
+config.bat
+node_modules
