@@ -6,6 +6,11 @@
 
 import mesop as me
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from utils.chat import chat, State
 from utils.client import ClientManager
 from utils.common import DISABLE_SAFETY, DISTRIBUTION_HOST, DISTRIBUTION_PORT, on_attach
@@ -38,4 +43,6 @@ def page():
 if __name__ == "__main__":
     import subprocess
 
+import utils.transport
+import utils.session
     subprocess.run(["mesop", __file__])
